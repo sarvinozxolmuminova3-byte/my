@@ -1,0 +1,179 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f4f4;
+    color:#1f045f;
+}
+
+/* Navbar */
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:#1f045f;
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    padding:18px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.05);
+    z-index:1000;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:rgb(226, 28, 28);
+}
+
+/* Hero */
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:white;
+}
+
+.hero h1{
+    font-size:45px;
+    font-weight:800;
+}
+
+section{
+    padding:100px 10%;
+}
+
+/* Cards */
+.card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+    margin-top:40px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.05);
+    transition:0.3s;
+    text-align:center;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+/* Certificate Image */
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:10px;
+    margin-bottom:15px;
+}
+
+/* Button */
+.btn{
+    display:inline-block;
+    margin-top:10px;
+    padding:8px 16px;
+    background:#222;
+    color:white;
+    border-radius:20px;
+    text-decoration:none;
+    font-size:14px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#444;
+}
+
+/* Back To Top */
+#topBtn{
+    position:fixed;
+    bottom:30px;
+    right:30px;
+    background:#222;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:50%;
+    cursor:pointer;
+    display:none;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:40px;
+    background:white;
+    border-top:1px solid #eee;
+}
+
+/* Clock Navbar */
+.clock-nav{
+    display:flex;
+    align-items:center;
+    justify-content:flex-start;
+    gap:30px;
+    padding:15px;
+    background:#1f045f;
+}
+
+.clock-nav #clock{
+    font-weight:500;
+    color:white;
+}
+
+/* Lightbox Overlay */
+#lightboxOverlay{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.8);
+    display:none;
+    justify-content:center;
+    align-items:center;
+    z-index:2000;
+    cursor:pointer;
+}
+
+#lightboxOverlay img{
+    max-width:90%;
+    max-height:90%;
+    border-radius:10px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.5);
+    transition: transform 0.3s ease;
+}
+
+#lightboxOverlay img:hover{
+    transform:scale(1.05);
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .hero h1{
+        font-size:30px;
+    }
+    nav{
+        gap:20px;
+        font-size:14px;
+    }
+}
